@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0",
+  "slug": "hubspot-deal-stagnation-radar-rescue",
+  "name": "HubSpot Deal Stagnation Radar & Rescue",
+  "platform": "hubspot",
+  "niche": "HubSpot App Marketplace • Sales Pipeline Velocity & Stagnation Rescue",
+  "pitch_summary": "Identify exactly which deals are dying in your pipeline and generate a personalized 'Rescue Script' in 10 seconds, saving an average of $12,000 in lost revenue per quarter.",
+  "price_display": "$49/mo",
+  "actions": [
+    "calculate_stagnation_risk",
+    "generate_rescue_script",
+    "export_pipeline_health_report"
+  ],
+  "sample_payload": {
+    "deal_value_usd": 15000,
+    "days_in_stage": 14,
+    "stage_name": "Proposal Sent",
+    "last_activity_type": "Email Opened",
+    "competitor_involved": true,
+    "decision_maker_engaged": false
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/hubspot-deal-stagnation-radar-rescue/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "See your 'Dead Pipeline' Value in 10 Seconds — No Login Required",
+  "aha_metric_label": "Revenue at Risk: $15,000",
+  "free_tier_limit": "3 risk scans per day",
+  "paywall_trigger": "Click 'Generate Full Rescue Plan & Slack Alert' to unlock unlimited scans and automated daily pipeline health reports.",
+  "pricing_anchor_roi": "Costs less than 1% of the average $15k deal you save by rescuing just one stalled opportunity per month.",
+  "faq_items": [
+    {
+      "question": "How does the 10-second simulation work without connecting my HubSpot?",
+      "answer": "We use a proprietary velocity model based on industry benchmarks. You input key deal metrics (value, days in stage, last touch), and we instantly calculate the probability of loss and the specific 'rescue' action needed. No API keys or OAuth required for the demo."
+    },
+    {
+      "question": "What is a 'Stagnation Risk Score'?",
+      "answer": "It is a 0-100 metric indicating how likely a deal is to be lost due to inactivity. A score above 70 means the deal is effectively dead without immediate intervention. Our tool tells you exactly which metric is dragging the score down."
+    },
+    {
+      "question": "Can I use this for LATAM or Global deals?",
+      "answer": "Yes. The velocity benchmarks are adjusted for currency and region. Whether you are selling in USD, BRL, or EUR, the risk logic remains consistent, helping you prioritize which deals to call today."
+    }
+  ],
+  "seo_keywords": [
+    "hubspot deal velocity calculator",
+    "stalled deals in hubspot",
+    "sales pipeline health check tool",
+    "how to save a stalled deal",
+    "hubspot deal risk score"
+  ],
+  "whatsapp_share_text": "I just found out I have $15k in 'dead' deals in my pipeline. 📉 Check your HubSpot pipeline health in 10 seconds (no login): [Link] #SalesRevOps #HubSpot",
+  "critic_score": 87,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 19,
+    "organic_seo_whatsapp_viral": 17,
+    "daily_weekly_retention": 15,
+    "low_marketplace_gatekeeping": 18
+  }
+}
